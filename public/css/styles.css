@@ -1,0 +1,37 @@
+body {
+    text-align: center;
+    background-image: url("../img/starrs.jpg");
+    background-size: cover;
+    background-position: center;
+
+}
+img {
+    display: block;
+    margin: 40px auto;
+    max-width: 80%;
+    max-height: 100%;
+}
+
+footer {
+    margin-top: 90px;
+    background: rgb(29, 191, 236);
+    text-align: center;
+    padding: 18px 10px 22px;
+    
+}
+
+
+footer .footer-text {
+    font-size: 11px;
+    /* smaller font requirement */
+    color: #dee2e6;
+    /* different font color requirement */
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    opacity: 0.95;
+}
+
+
+.nasaTitle{
+    color: white;
+}
